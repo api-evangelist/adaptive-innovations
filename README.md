@@ -66,7 +66,7 @@
 
 Adaptive Innovations Co. is an AI-native home health provider headquartered in New York, NY, with operations centered in Texas. Founded in 2025 by Alex Wendland and Logan Stinson (co-CEOs), Hunter Stinson (COO) and Ryan Tolsma (CTO), the company pairs clinicians in the home with an internally built "AI operating system" that automates medical intake, scheduling, charting, and compliance billing. It delivers care under the Adaptive Home Health brand (adaptivehh.com), a Medicare-certified agency that reports 100,000+ patient visits, 500+ referring healthcare organizations and roughly 500 clinical staff. Adaptive raised $60M across a Seed and a $50M Series A (June 2026) led by Felicis and Bain Capital Ventures, with Optum Ventures, BoxGroup, Conviction, SV Angel, Sunflower Capital, Constellation and Dorm Room Fund participating. Its software is operated internally and shipped to patients and clinicians as an iOS/Android app; as of this profile Adaptive publishes no public developer program, API reference, or machine-readable contract.
 
-**Areas:** Company · Healthcare · Home Health · Healthcare Services · Artificial Intelligence · Clinical Operations · Medicare · Care Delivery
+**Areas:** Company · Healthcare · Home Care · Healthcare Services · Artificial Intelligence · Clinical Operations · Medicare · Care Delivery
 
 ## Adaptive Innovations on APIs.io
 
@@ -104,7 +104,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 7.4** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 7.2** — minimal · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
@@ -113,7 +113,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 10.5 |
+| Access clarity | 12.8 |
 
 **Agent readiness 2.5** — human-only
 
@@ -138,8 +138,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 7.4** — Health
+**Regulatory alignment 2.9** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/adaptive-innovations/](https://apis.io/providers/adaptive-innovations/).
 
